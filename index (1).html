@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashirbad Bakery, Tezpur</title>
+<meta name="description" content="Ashirbad Bakery, Tezpur, Assam. Cakes, pastries, bread and tea-time snacks. Order on 9435181881.">
+<style>
+:root{--maroon:#6b1f2a;--cream:#faf3e6;--ink:#2b1d1a;--gold:#b8862f;--line:#d9c8a9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--cream);color:var(--ink);line-height:1.7;font-size:17px}
+a{color:inherit}
+.wrap{max-width:960px;margin:auto;padding:0 22px}
+.top{border-bottom:1px solid var(--line);background:var(--cream);position:sticky;top:0;z-index:10}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-size:1.35rem;font-style:italic;color:var(--maroon);text-decoration:none;font-weight:bold}
+.top nav a{margin-left:20px;text-decoration:none;font-size:.95rem}
+.top nav a:hover{color:var(--maroon);text-decoration:underline}
+#tg{display:none;background:none;border:1px solid var(--maroon);color:var(--maroon);padding:4px 12px;font:inherit;cursor:pointer}
+.hero{padding:70px 0 56px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--gold);margin-bottom:10px}
+h1{font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.1;color:var(--maroon);font-weight:normal;margin-bottom:16px}
+h1 em{font-style:italic}
+.hero p{margin-bottom:22px;max-width:480px}
+.btn{display:inline-block;background:var(--maroon);color:#fff;padding:12px 24px;text-decoration:none;border:0;font:inherit;cursor:pointer}
+.btn:hover{background:#4a141c}
+.btn.ghost{background:none;color:var(--maroon);border:1px solid var(--maroon);margin-left:8px}
+.btn.ghost:hover{background:var(--maroon);color:#fff}
+.stamp{border:2px solid var(--maroon);padding:26px 22px;text-align:center;transform:rotate(2deg);background:#fffaf0}
+.stamp b{display:block;font-size:1.6rem;color:var(--maroon);font-style:italic}
+.stamp span{font-size:.9rem}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.8rem;color:var(--maroon);font-weight:normal;font-style:italic;margin-bottom:6px}
+.lead{color:#6a5a52;margin-bottom:26px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px 48px}
+.item{display:flex;align-items:baseline;gap:8px;padding:6px 0}
+.item b{font-weight:normal;white-space:nowrap}
+.item i{flex:1;border-bottom:1px dotted #a89478;transform:translateY(-4px)}
+.item small{color:#6a5a52;font-size:.85rem;white-space:nowrap}
+.steps{counter-reset:s;list-style:none;display:grid;gap:14px}
+.steps li{counter-increment:s;padding-left:46px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border:1px solid var(--maroon);border-radius:50%;text-align:center;line-height:30px;color:var(--maroon)}
+.note{background:#fffaf0;border-left:3px solid var(--gold);padding:14px 18px;margin-top:22px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.photos figure{margin:0}.photos img{width:100%;height:220px;object-fit:cover;display:block}.photos figcaption{font-style:italic;color:#6a5a52;font-size:.9rem;padding-top:6px}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;color:var(--maroon)}
+details p{margin-top:6px}
+.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:44px}
+form{display:grid;gap:12px}
+label{font-size:.85rem;color:#6a5a52}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);background:#fff;font:inherit;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold)}
+.ok{display:none;color:#1e6b3a}
+.info p{margin-bottom:12px}
+.info a{color:var(--maroon)}
+footer{padding:28px 0;text-align:center;font-size:.9rem;color:#6a5a52}
+@media(max-width:760px){
+ #tg{display:block}
+ .top nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--cream);padding:14px 22px;border-bottom:1px solid var(--line)}
+ .top nav.open{display:block}
+ .top nav a{display:block;margin:0;padding:8px 0}
+ .hero .wrap,.two,.contact{grid-template-columns:1fr}
+ .stamp{transform:none}
+ .btn.ghost{margin:10px 0 0}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+ <a class="logo" href="#top">Ashirbad Bakery</a>
+ <button id="tg" aria-label="Menu">Menu</button>
+ <nav id="nv"><a href="#menu">What we bake</a><a href="#order">How to order</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+</div></div>
+
+<div class="hero" id="top"><div class="wrap">
+ <div>
+  <div class="eyebrow">Tezpur, Assam</div>
+  <h1>Cakes and bread for <em>your table</em>, baked in Tezpur.</h1>
+  <p>Ashirbad Bakery makes cakes, pastries, bread and tea-time snacks for birthdays, festivals and ordinary mornings. Come to the shop, call us, or send an order on WhatsApp.</p>
+  <a class="btn" href="#contact">Place an order</a><a class="btn ghost" href="tel:+919435181881">Call 9435181881</a>
+ </div>
+ <div class="stamp"><b>Custom cakes</b><span>Tell us the flavour, weight and date.<br>We will do the rest.</span></div>
+</div></div>
+
+<section id="menu"><div class="wrap">
+ <h2>What we bake</h2>
+ <p class="lead">Prices depend on weight and design, so please call or message for today's rates.</p>
+ <div class="two">
+  <div>
+   <div class="item"><b>Cakes (by the pound)</b><i></i><small>Pineapple, chocolate, black forest</small></div>
+   <div class="item"><b>Custom &amp; wedding cakes</b><i></i><small>Book ahead</small></div>
+   <div class="item"><b>Pastries</b><i></i><small>Single pieces</small></div>
+   <div class="item"><b>Cupcakes</b><i></i><small>Boxes of 6 or 12</small></div>
+  </div>
+  <div>
+   <div class="item"><b>Bread &amp; pav</b><i></i><small>Milk, brown, buns</small></div>
+   <div class="item"><b>Biscuits &amp; cookies</b><i></i><small>For tea time</small></div>
+   <div class="item"><b>Puffs &amp; patties</b><i></i><small>Savoury</small></div>
+   <div class="item"><b>Bulk &amp; gift boxes</b><i></i><small>Offices, functions</small></div>
+  </div>
+ </div>
+ <div class="note">Festival season (Puja, Bihu, Christmas, New Year) gets busy. Please book cakes and bulk orders a few days early.</div>
+</div></section>
+
+<section id="gallery" style="display:none"><div class="wrap">
+ <h2>From our kitchen</h2><p class="lead">A few recent bakes.</p>
+ <div class="photos">
+  <figure><img src="images/pineapple-cake.jpg" alt="Pineapple cake from Ashirbad Bakery" loading="lazy"><figcaption>Pineapple cake</figcaption></figure>
+  <figure><img src="images/2.jpg" alt="Pastries from Ashirbad Bakery" loading="lazy"><figcaption>Pastries</figcaption></figure>
+  <figure><img src="images/3.jpg" alt="Bread from Ashirbad Bakery" loading="lazy"><figcaption>Fresh bread</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="order"><div class="wrap">
+ <h2>How to order</h2>
+ <p class="lead">It takes about a minute.</p>
+ <ol class="steps">
+  <li>Tell us what you want and for which date, by phone, WhatsApp or the form below.</li>
+  <li>We confirm the price and timing with you.</li>
+  <li>Pick it up from the shop, or we deliver within Tezpur.</li>
+ </ol>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <h2>Questions</h2>
+ <details><summary>Can I get a cake made to my design?</summary><p>Yes. Share the flavour, weight, any message for the cake and the date. For complex designs please give us two days.</p></details>
+ <details><summary>Do you deliver?</summary><p>We deliver in Tezpur. For nearby areas, call 9435181881 and we will let you know.</p></details>
+ <details><summary>When are you open?</summary><p>Daily, roughly 8 AM to 9 PM. Please call before a long trip to the shop.</p></details>
+</div></section>
+
+<section id="contact" style="border-bottom:0"><div class="wrap">
+ <h2>Order or get in touch</h2>
+ <p class="lead">Your order opens in WhatsApp so you can check it before sending.</p>
+ <div class="contact">
+  <form id="f">
+   <div><label for="n">Your name</label><input id="n" required></div>
+   <div><label for="p">Phone</label><input id="p" type="tel" pattern="[0-9+ ]{10,14}" required></div>
+   <div><label for="i">What do you need?</label>
+    <select id="i" required><option value="">Choose</option><option>Cake</option><option>Custom or wedding cake</option><option>Pastries or cupcakes</option><option>Bread or snacks</option><option>Bulk or gift box</option></select></div>
+   <div><label for="d">Needed on</label><input id="d" type="date" required></div>
+   <div><label for="m">Details</label><textarea id="m" rows="3" placeholder="Flavour, weight, message on cake, address for delivery" required></textarea></div>
+   <button class="btn" type="submit">Send on WhatsApp</button>
+   <p class="ok" id="ok">Opening WhatsApp…</p>
+  </form>
+  <div class="info">
+   <p><strong>Ashirbad Bakery</strong><br>Tezpur, Sonitpur, Assam</p>
+   <p>Phone: <a href="tel:+919435181881">9435181881</a><br>WhatsApp: <a href="https://wa.me/919435181881" target="_blank" rel="noopener">9435181881</a></p>
+   <p>Open daily, about 8 AM to 9 PM</p>
+   <iframe title="Map of Tezpur" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:220px;border:1px solid var(--line)" src="https://maps.google.com/maps?q=Tezpur%2C%20Assam&z=13&output=embed"></iframe>
+   <p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&query=Tezpur%2C+Assam" target="_blank" rel="noopener">Open in Google Maps</a></p>
+  </div>
+ </div>
+</div></section>
+
+<footer>© <span id="y"></span> Ashirbad Bakery, Tezpur · 9435181881</footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const nv=document.getElementById('nv');
+document.getElementById('tg').onclick=()=>nv.classList.toggle('open');
+nv.querySelectorAll('a').forEach(a=>a.onclick=()=>nv.classList.remove('open'));
+document.getElementById('d').min=new Date().toISOString().split('T')[0];
+// show the gallery only when real photos exist in /images
+const g=document.getElementById('gallery');
+g.querySelectorAll('img').forEach(im=>{
+ im.onerror=()=>{im.parentElement.remove();if(!g.querySelector('img'))g.style.display='none'};
+ im.onload=()=>{g.style.display='block'};
+});
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>encodeURIComponent(document.getElementById(id).value.trim());
+ const t=`Hello Ashirbad Bakery, I would like to order.%0AName: ${v('n')}%0APhone: ${v('p')}%0AItem: ${v('i')}%0ANeeded on: ${v('d')}%0ADetails: ${v('m')}`;
+ document.getElementById('ok').style.display='block';
+ window.open('https://wa.me/919435181881?text='+t,'_blank');
+});
+</script>
+</body>
+</html>
